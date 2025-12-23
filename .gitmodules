@@ -1,0 +1,6 @@
+[submodule "ashok-oldrepo"]
+	path = ashok-oldrepo
+	url = https://github.com/ashokpedavalli/ashok-oldrepo.git
+[submodule "ashok-newrepo"]
+	path = ashok-newrepo
+	url = https://github.com/ashokpedavalli/ashok-newrepo.git
